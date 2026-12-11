@@ -1,0 +1,142 @@
+/* IMPORTACIÓN TIPOGRAFÍA */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* VARIABLES CSS */
+:root {
+    --front-ppal:"DM Serif Display", serif;
+    --front-sec:"Rubik", sans-serif;
+    --bg-ppal:#FFFAF0;
+    --bg-sec:#F3E2C7;
+    --titles:#503326;
+    --text:#503326;
+    --accent:#A2482E;
+}
+/* RESETEO DE ESTILOS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS GENERALES */
+
+body {
+    font-family: var(--front-sec);
+    background-color: var(--bg-ppal);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 1rem;
+}
+p
+    {
+        font-weight: 400;
+    }
+/* ESTILOS DE ENCABEZADOS */
+
+h1, h2, h3, h4 {
+    font-family: var(--front-ppal);
+    color: var(--titles);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+h3 {
+    font-size: 2rem;
+}
+h4 {
+    font-size: 1.5rem;
+}
+
+/* ESTILOS DE ENLACES */
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    font-family: var(--front-sec);
+}
+
+/* HEADER */
+header {
+    background-color: var(--bg-sec);
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* NAV */
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    list-style: none;
+}
+nav a {
+    margin: 0 1rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--titles);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--text);
+    color: var(--bg-ppal);
+    padding: 2rem;
+    text-align: center;
+}
+
+footer h2, footer p, footer a {
+    margin-bottom: 1rem;
+    color: var(--bg-ppal);
+}
+
+/*IMAGENES*/
+.logo {
+    width: 130px;
+    height: auto;
+}
+.imagen-negocio {
+    width: 50vw;
+    height: auto;
+    margin-bottom: 1rem;
+}
+.rrsswsp {
+    width: 50px;
+    height: auto;
+    margin-right: 0.5rem;
+}
+.rrssig {
+    width: 70px;
+    height: auto;
+    margin-right: 0.5rem;
+}
+.imagen-nosotros {
+    width: 30vw;
+    height: auto;
+}
+.imagen-productos {
+    width: 250px;
+    height: auto;
+}
+.img-ppal-productos {
+    width: 50vw;
+    height: auto;
+}
+.imagen-curiosidades {
+    width: 25vw;
+    height: auto;
+}
+.img-contacto {
+    width: 70vw;
+    height: auto;
+    margin-bottom: 1rem;
+}
